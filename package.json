@@ -19,10 +19,12 @@
     "react": "19.2.3",
     "react-native": "0.85.3",
     "react-native-blob-util": "^0.24.7",
+    "react-native-feather": "^2.0.0",
     "react-native-pdf": "^7.0.4",
     "react-native-pdf-thumbnail": "^1.0.7",
     "react-native-safe-area-context": "^5.5.2",
-    "react-native-screens": "^4.24.0"
+    "react-native-screens": "^4.24.0",
+    "react-native-svg": "^15.15.4"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",

@@ -9,6 +9,7 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
+import { ChevronRight, FileText, LogOut } from 'react-native-feather';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { GoogleSignin } from '@react-native-google-signin/google-signin';
 import { NativeStackScreenProps } from '@react-navigation/native-stack';
@@ -151,7 +152,7 @@ export default function FileListScreen({ navigation }: Props) {
       <View style={[styles.header, { paddingTop: insets.top + 14 }]}>
         <Text style={styles.title}>DossiePDF</Text>
         <TouchableOpacity onPress={handleSignOut}>
-          <Text style={styles.signOut}>Sign out</Text>
+          <LogOut color="#A0AEC0" size={20} />
         </TouchableOpacity>
       </View>
 
@@ -203,7 +204,7 @@ export default function FileListScreen({ navigation }: Props) {
                     {item.isProcessing ? (
                       <ActivityIndicator size="small" color="#4A90E2" />
                     ) : (
-                      <Text style={styles.thumbLabel}>PDF</Text>
+                      <FileText color="#A0AEC0" size={20} />
                     )}
                   </View>
                 )}
@@ -228,7 +229,7 @@ export default function FileListScreen({ navigation }: Props) {
               {downloading === item.driveFile.id ? (
                 <ActivityIndicator size="small" color="#4A90E2" />
               ) : (
-                <Text style={styles.arrow}>›</Text>
+                <ChevronRight color="#CBD5E0" size={20} />
               )}
             </TouchableOpacity>
           )}

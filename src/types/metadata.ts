@@ -11,6 +11,8 @@ export interface DocumentMetadata {
 export interface IndexEntry extends DocumentMetadata {
   thumbnailFileId?: string;
   metadataFolderId?: string;
+  driveFileId?: string;
+  collectionId?: string | null;
 }
 
 export type MetadataIndex = Record<string, IndexEntry>;
